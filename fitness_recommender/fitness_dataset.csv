@@ -1,0 +1,9 @@
+age,height,weight,gender,activity,goal,diet,workout
+22,170,65,male,active,muscle_gain,"Morning: Oats + milk + banana | Snack: Protein shake | Lunch: Brown rice + chicken + veggies | Evening: Nuts + fruits | Dinner: Roti + paneer + salad","Weight training (45 min) + 15 min cardio"
+30,175,80,male,moderate,weight_loss,"Morning: Green tea + boiled eggs | Snack: Apple | Lunch: Grilled chicken + quinoa + salad | Evening: Green tea + almonds | Dinner: Vegetable soup + roti","Cardio (30 min) + Yoga (20 min)"
+40,160,70,female,sedentary,maintenance,"Morning: Herbal tea + fruits | Snack: Yogurt | Lunch: Dal + brown rice + vegetables | Evening: Green tea + sprouts | Dinner: Roti + sabzi + salad","Walking (30 min) + Light yoga"
+25,180,75,male,active,muscle_gain,"Morning: Peanut butter toast + milk | Snack: Protein bar | Lunch: Chicken breast + rice + salad | Evening: Smoothie | Dinner: Fish + roti + veggies","Strength training (1 hr) + HIIT (15 min)"
+35,165,90,female,moderate,weight_loss,"Morning: Lemon water + boiled eggs | Snack: Papaya | Lunch: Brown rice + dal + salad | Evening: Buttermilk + sprouts | Dinner: Vegetable soup + 2 rotis","Cardio (40 min) + Functional training (20 min)"
+45,172,68,female,sedentary,maintenance,"Morning: Herbal tea + nuts | Snack: Fruit salad | Lunch: Khichdi + sabzi | Evening: Green tea + sprouts | Dinner: Roti + dal + salad","Yoga (40 min) + Stretching (15 min)"
+28,178,85,male,active,weight_loss,"Morning: Black coffee + oats | Snack: Boiled egg whites | Lunch: Grilled fish + veggies | Evening: Green tea + almonds | Dinner: Soup + salad","Cardio (45 min) + CrossFit (30 min)"
+32,160,55,female,moderate,muscle_gain,"Morning: Smoothie + oats | Snack: Protein shake | Lunch: Paneer + quinoa + vegetables | Evening: Nuts + milk | Dinner: Roti + dal + salad","Strength training (40 min) + Pilates (20 min)"

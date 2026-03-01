@@ -1,0 +1,145 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+
+    /* Background image */
+    background-image: url("fitness\ iamge.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Container */
+.container {
+    background-color:darksalmon;
+    margin-top: 30px;
+    padding: 30px;
+    border-radius: 12px;
+    width: 80%;
+    max-width: 700px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+    opacity: 0.93;
+}
+
+
+h1 {
+    color:red;
+    margin-bottom: 20px;
+    background-color: yellow;
+    display: inline;
+}
+
+.result-box h2 {
+    color:brown;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 15px;
+    
+}
+
+#height{
+    width: 600px;
+
+}
+#weight{
+    width: 600px;
+}
+#age{
+    width: 600px;
+}
+.inp{
+    width: 625px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #34495e;
+    margin-bottom: 5px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #bdc3c7;
+    font-size: 14px;
+}
+
+/* Button */
+.btn {
+    background:green;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: #219150;
+}
+
+/* Results */
+.result-box {
+    background-color:aqua;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.result-box ul {
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.result-box li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* Time labels */
+.result-box li .time {
+    font-weight: bold;
+    color: #0072ff;
+}
+
+/* Diet vs Workout colors */
+.diet-list li {
+    background: #d1f0d1;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+.workout-list li {
+    background: #d1f0d1;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-bottom: 5px;
+}
+
+/* Icons */
+.diet-list li i {
+    margin-right: 10px;
+    color: #ff4500;
+}
+
+.workout-list li i {
+    margin-right: 10px;
+    color: #ff4500;
+}
